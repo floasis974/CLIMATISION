@@ -39,7 +39,7 @@ export function Hero() {
               <span className="h-5 w-px bg-white/70" />
               {hero.label}
             </p>
-            <h1 className="text-4xl font-light uppercase leading-[1.1] tracking-tight sm:text-5xl lg:text-[3.25rem]">
+            <h1 className="text-[2.1rem] font-light uppercase leading-[1.1] tracking-tight sm:text-5xl lg:text-[3.25rem]">
               {hero.title.map((line, i) => (
                 <span key={line} className="block">
                   {line}
