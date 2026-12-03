@@ -29,7 +29,7 @@ export function Hero() {
         className="-z-10 object-cover object-center"
       />
       {/* Voile pour garantir la lisibilité du texte sur l'image */}
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/30 via-transparent to-black/20" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/55 via-black/15 to-black/35" />
 
       <Container className="relative flex flex-1 flex-col justify-between gap-10 pb-6 pt-28 sm:pb-8 lg:pt-32">
         {/* Zone haute : titre à gauche, services à droite */}
