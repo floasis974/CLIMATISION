@@ -3,8 +3,8 @@
  * à remplacer par le vrai copy. L'image se change via `image`.
  */
 export const hero = {
-  /** Photo de fond (public/images/hero.webp). */
-  image: "/images/hero.webp",
+  /** Photo de fond (public/images/hero-dark.webp). */
+  image: "/images/hero-dark.webp",
   imageAlt: "",
   label: "Creative agency",
   title: ["Design that", "captivates today", "& inspires", "tomorrow."],

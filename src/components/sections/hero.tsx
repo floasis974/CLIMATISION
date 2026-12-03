@@ -19,17 +19,20 @@ const glass = "border border-white/20 bg-white/10 backdrop-blur-md";
 
 export function Hero() {
   return (
-    <section className="relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-neutral-900 text-white">
-      <Image
-        src={hero.image}
-        alt={hero.imageAlt}
-        fill
-        priority
-        sizes="100vw"
-        className="-z-10 object-cover object-center"
-      />
+    <section className="relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-[#030401] text-white">
+      {/* Mobile : plein cadre. Desktop : image à son ratio, centrée, fondue sur les côtés. */}
+      <div className="absolute inset-0 -z-10 md:inset-y-0 md:left-1/2 md:right-auto md:aspect-[736/1308] md:-translate-x-1/2 md:[mask-image:linear-gradient(to_right,transparent,black_30%,black_70%,transparent)]">
+        <Image
+          src={hero.image}
+          alt={hero.imageAlt}
+          fill
+          priority
+          sizes="(min-width: 768px) 50vh, 100vw"
+          className="object-cover object-center"
+        />
+      </div>
       {/* Voile pour garantir la lisibilité du texte sur l'image */}
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/50 via-black/10 to-black/30" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/30 via-transparent to-black/20" />
 
       <Container className="relative flex flex-1 flex-col justify-between gap-10 pb-6 pt-28 sm:pb-8 lg:pt-32">
         {/* Zone haute : titre à gauche, services à droite */}
