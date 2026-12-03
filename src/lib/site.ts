@@ -19,4 +19,9 @@ export const site = {
 } as const;
 
 /** Navigation principale (ancres ou routes). Remplie au fil des blocs. */
-export const nav: { label: string; href: string }[] = [];
+export const nav: { label: string; href: string }[] = [
+  { label: "Home", href: "/" },
+  { label: "Cases", href: "#cases" },
+  { label: "Service", href: "#service" },
+  { label: "About", href: "#about" },
+];

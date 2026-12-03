@@ -1,9 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Geist } from "next/font/google";
+import { Inter } from "next/font/google";
+import { Header } from "@/components/layout/header";
 import { site } from "@/lib/site";
 import "./globals.css";
 
-const fontSans = Geist({
+const fontSans = Inter({
   variable: "--font-sans-family",
   subsets: ["latin"],
 });
@@ -30,8 +31,8 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="fr" className={`${fontSans.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">
-        {/* <Header /> — à brancher lors du bloc Header */}
+      <body className="relative min-h-full flex flex-col">
+        <Header />
         <main className="flex-1">{children}</main>
         {/* <Footer /> — à brancher lors du bloc Footer */}
       </body>
