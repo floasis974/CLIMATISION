@@ -11,7 +11,7 @@ export function NavPills() {
   return (
     <nav
       aria-label="Principal"
-      className="flex items-center gap-1 rounded-full border border-white/20 bg-white/10 p-1 backdrop-blur-md"
+      className="flex items-center gap-1 rounded-full border border-white/20 bg-white/10 p-1.5 backdrop-blur-md"
     >
       {nav.map((item) => {
         const active = item.href === pathname;
@@ -21,7 +21,7 @@ export function NavPills() {
             href={item.href}
             aria-current={active ? "page" : undefined}
             className={cn(
-              "rounded-full px-3.5 py-1.5 text-xs font-medium transition-colors",
+              "rounded-full px-3 py-2 text-sm font-medium transition-colors sm:px-5",
               active ? "bg-white text-black" : "text-white/85 hover:text-white",
             )}
           >

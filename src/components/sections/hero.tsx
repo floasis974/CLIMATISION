@@ -31,12 +31,12 @@ export function Hero() {
       {/* Voile pour garantir la lisibilité du texte sur l'image */}
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/55 via-black/15 to-black/35" />
 
-      <Container className="relative flex flex-1 flex-col justify-between gap-10 pb-6 pt-28 sm:pb-8 lg:pt-32">
+      <Container size="wide" className="relative flex flex-1 flex-col justify-between gap-10 pb-6 pt-28 sm:pb-8 lg:pt-32">
         {/* Zone haute : titre à gauche, services à droite */}
         <div className="flex flex-1 flex-col justify-center gap-10 lg:flex-row lg:items-center lg:justify-between">
           <div className="max-w-xl">
-            <p className="mb-5 flex items-center gap-2 text-xs text-white/80">
-              <span className="h-3 w-px bg-white/70" />
+            <p className="mb-6 flex items-center gap-3 text-base text-white/85 sm:text-lg">
+              <span className="h-5 w-px bg-white/70" />
               {hero.label}
             </p>
             <h1 className="text-4xl font-light uppercase leading-[1.1] tracking-tight sm:text-5xl lg:text-[3.25rem]">
@@ -58,12 +58,12 @@ export function Hero() {
           </div>
 
           <div className="lg:self-center lg:text-left">
-            <ul className="space-y-1.5 text-sm font-medium uppercase tracking-wide sm:text-base">
+            <ul className="space-y-2 text-xl font-medium uppercase tracking-wide sm:text-2xl">
               {hero.services.map((s) => (
                 <li key={s}>{s}</li>
               ))}
             </ul>
-            <p className="mt-4 max-w-[14rem] text-xs leading-snug text-white/70">
+            <p className="mt-5 max-w-[18rem] text-sm leading-snug text-white/75 sm:text-base">
               {hero.pitch}
             </p>
           </div>
