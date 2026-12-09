@@ -20,8 +20,8 @@ export const site = {
 
 /** Navigation principale (ancres ou routes). Remplie au fil des blocs. */
 export const nav: { label: string; href: string }[] = [
-  { label: "Home", href: "/" },
-  { label: "Cases", href: "#cases" },
-  { label: "Service", href: "#service" },
-  { label: "About", href: "#about" },
+  { label: "Accueil", href: "/" },
+  { label: "Projets", href: "#cases" },
+  { label: "Services", href: "#service" },
+  { label: "À propos", href: "#about" },
 ];

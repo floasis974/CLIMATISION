@@ -31,39 +31,37 @@ export function Hero() {
       {/* Voile pour garantir la lisibilité du texte sur l'image */}
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/55 via-black/15 to-black/35" />
 
-      <Container size="wide" className="relative flex flex-1 flex-col justify-between gap-10 pb-6 pt-28 sm:pb-8 lg:pt-32">
-        {/* Zone haute : titre à gauche, services à droite */}
-        <div className="flex flex-1 flex-col justify-center gap-10 lg:flex-row lg:items-center lg:justify-between">
-          <div className="max-w-xl">
-            <p className="mb-6 flex items-center gap-3 text-base text-white/85 sm:text-lg">
-              <span className="h-5 w-px bg-white/70" />
-              {hero.label}
-            </p>
-            <h1 className="text-[2.1rem] font-light uppercase leading-[1.1] tracking-tight sm:text-5xl lg:text-[3.25rem]">
-              {hero.title.map((line, i) => (
-                <span key={line} className="block">
-                  {line}
-                  {i === hero.title.length - 1 && (
-                    <a
-                      href={hero.cta.href}
-                      aria-label={hero.cta.label}
-                      className="ml-5 inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/40 align-middle text-white/90 transition-colors hover:bg-white hover:text-black"
-                    >
-                      <ArrowUpRight width={20} height={20} />
-                    </a>
-                  )}
-                </span>
-              ))}
-            </h1>
-          </div>
+      <Container size="wide" className="relative flex flex-1 flex-col justify-between gap-10 pb-6 pt-32 sm:pb-8 lg:pt-36">
+        {/* Zone haute : tout le texte centré */}
+        <div className="mx-auto flex w-full max-w-4xl flex-1 flex-col items-center justify-center gap-8 text-center">
+          <p className="flex items-center gap-3 text-base text-white/85 sm:text-lg">
+            <span className="h-5 w-px bg-white/70" />
+            {hero.label}
+          </p>
 
-          <div className="lg:self-center lg:text-left">
-            <ul className="space-y-2 text-xl font-medium uppercase tracking-wide sm:text-2xl">
+          <h1 className="text-balance text-[2.1rem] font-light uppercase leading-[1.1] tracking-tight sm:text-5xl lg:text-[3.5rem]">
+            {hero.title.map((line) => (
+              <span key={line} className="block">
+                {line}
+              </span>
+            ))}
+          </h1>
+
+          <a
+            href={hero.cta.href}
+            aria-label={hero.cta.label}
+            className="inline-flex h-14 w-14 items-center justify-center rounded-full border border-white/40 text-white/90 transition-colors hover:bg-white hover:text-black"
+          >
+            <ArrowUpRight width={22} height={22} />
+          </a>
+
+          <div className="flex flex-col items-center gap-4">
+            <ul className="flex flex-wrap justify-center gap-x-8 gap-y-1 text-lg font-medium uppercase tracking-wide sm:text-xl">
               {hero.services.map((s) => (
                 <li key={s}>{s}</li>
               ))}
             </ul>
-            <p className="mt-5 max-w-[18rem] text-sm leading-snug text-white/75 sm:text-base">
+            <p className="max-w-md text-balance text-sm leading-snug text-white/75 sm:text-base">
               {hero.pitch}
             </p>
           </div>

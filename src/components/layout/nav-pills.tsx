@@ -21,7 +21,7 @@ export function NavPills() {
             href={item.href}
             aria-current={active ? "page" : undefined}
             className={cn(
-              "rounded-full px-3 py-2 text-sm font-medium transition-colors sm:px-5",
+              "whitespace-nowrap rounded-full px-3 py-2 text-sm font-medium transition-colors sm:px-5",
               active ? "bg-white text-black" : "text-white/85 hover:text-white",
             )}
           >

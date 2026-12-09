@@ -6,17 +6,17 @@ export const hero = {
   /** Photo de fond (public/images/hero-sunset.webp). */
   image: "/images/hero-sunset.webp",
   imageAlt: "",
-  label: "Creative agency",
-  title: ["Design that", "captivates today", "& inspires", "tomorrow."],
+  label: "Agence créative",
+  title: ["Un design qui captive", "aujourd'hui et inspire", "demain."],
   cta: { href: "#cases", label: "Découvrir" },
-  services: ["Branding", "Art direction", "Digital identity"],
-  pitch: "Architecting bold visual languages for growth",
+  services: ["Branding", "Direction artistique", "Identité digitale"],
+  pitch: "Des langages visuels audacieux pour accélérer votre croissance",
   cards: {
     identity: {
-      title: "Define your identity.",
-      caption: "Evolving design intelligence",
+      title: "Définissez votre identité.",
+      caption: "Une intelligence du design en évolution",
     },
-    stat: { value: "95%", caption: "Conversion-led design" },
+    stat: { value: "95%", caption: "Un design pensé pour convertir" },
   },
   socials: [
     { name: "X", href: "#" },
